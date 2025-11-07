@@ -1,0 +1,216 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #eef2ff, #f5f7fb);
+  padding: 24px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(2, 6, 23, 0.08);
+  padding: 28px;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.login-logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  margin: 0 auto 10px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #4f46e5, #22d3ee);
+  color: #ffffff;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.login-header h2 {
+  margin: 8px 0 4px 0;
+  font-size: 22px;
+  color: #0f172a;
+}
+
+.login-header p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: #6b7280;
+}
+.remember {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+}
+
+.form-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 44px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  padding-left: 36px;
+}
+
+.form-row:focus-within {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12);
+}
+
+.input-icon {
+  position: absolute;
+  left: 10px;
+  font-size: 18px;
+  color: #9ca3af;
+}
+
+.form-row input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #0f172a;
+  padding: 0 40px 0 4px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 6px;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.toggle-password:hover {
+  background: #f3f4f6;
+}
+
+.login-button {
+  height: 44px;
+  border: none;
+  border-radius: 12px;
+  background: #4f46e5;
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.login-button:hover {
+  background: #4338ca;
+}
+
+.login-button:disabled {
+  background: #a5b4fc;
+  cursor: not-allowed;
+}
+
+.login-footer {
+  margin-top: 12px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.link-button {
+  background: transparent;
+  border: none;
+  color: #4f46e5;
+  cursor: pointer;
+}
+.link-button:hover { text-decoration: underline; }
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.modal {
+  width: 100%;
+  max-width: 480px;
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 24px 56px rgba(0,0,0,0.18);
+  overflow: hidden;
+}
+.modal-header { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; border-bottom: 1px solid #e5e7eb; }
+.modal-header h3 { margin: 0; font-size: 18px; }
+.modal-close { background: transparent; border: none; font-size: 18px; cursor: pointer; }
+.modal-body { padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 10px; padding: 12px 16px; border-top: 1px solid #e5e7eb; }
+.btn-secondary { height: 36px; padding: 0 14px; border-radius: 10px; border: 1px solid #e5e7eb; background: #fff; cursor: pointer; }
+.btn-primary { height: 36px; padding: 0 14px; border-radius: 10px; border: none; background: #4f46e5; color: #fff; cursor: pointer; }
+.btn-primary:hover { background: #4338ca; }
+
+.verification-row {
+  padding-right: 128px;
+}
+
+.verification-row input {
+  padding-right: 132px;
+}
+
+.send-code-button {
+  position: absolute;
+  right: 8px;
+  height: 32px;
+  padding: 0 12px;
+  border: none;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: #ffffff;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.send-code-button:hover {
+  background: #4338ca;
+}
+
+.send-code-button:disabled {
+  background: #a5b4fc;
+  cursor: not-allowed;
+}
+
+

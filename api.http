@@ -1,0 +1,66 @@
+# User Service Smoke Requests (REST Client)
+@base = http://localhost:8080
+
+### Send login code
+POST {{base}}/user/code
+Content-Type: application/x-www-form-urlencoded
+
+phone=13800000000
+
+### Register user
+POST {{base}}/user/register
+Content-Type: application/json
+
+{
+  "username": "new_user",
+  "password": "secret123",
+  "phone": "13800000001",
+  "code": "000000"
+}
+
+### Login
+POST {{base}}/user/login
+Content-Type: application/json
+
+{
+  "username": "new_user",
+  "password": "secret123"
+}
+
+### Get profile
+GET {{base}}/user/profile
+Authorization: Bearer {{token}}
+
+### Update profile
+PUT {{base}}/user/profile
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "username": "new_user",
+  "phone": "13800000001",
+  "sex": "male",
+  "idNumber": "110101199001011234"
+}
+
+### Send password code
+POST {{base}}/user/code
+Content-Type: application/x-www-form-urlencoded
+
+phone=13800000001
+
+### Change password
+PUT {{base}}/user/password
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "oldPassword": "secret123",
+  "newPassword": "secret456",
+  "code": "000000"
+}
+
+### Validate token
+GET {{base}}/token/validate
+Authorization: Bearer {{token}}
+
